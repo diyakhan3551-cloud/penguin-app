@@ -8,7 +8,7 @@ from sklearn.ensemble import RandomForestClassifier
 
 st.set_page_config(page_title="Penguin Species Predictor", page_icon="🐧", layout="centered")
 st.title("🐧 Penguin Species Predictor")
-st.write("Penguin ki naap enter karo, model batayega ye kon si species he.")
+st.write("Enter the penguin's measurements and the model will predict its species.")
 
 NUM = ["bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g"]
 CAT = ["island", "sex"]
@@ -65,4 +65,4 @@ if st.button("Predict"):
     st.bar_chart(pd.DataFrame({"Probability": probability},
                               index=model.classes_))
 
-st.caption("Ye ek practice project he.")
+st.caption("This is a practice project.")
